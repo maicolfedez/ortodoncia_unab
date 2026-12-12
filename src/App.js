@@ -359,7 +359,7 @@ export default function OrtodonciaApp() {
               onClick={() => setActiveTab('vert')} 
               className={`px-3 md:px-4 py-2 rounded-lg font-medium text-sm md:text-base transition-colors ${activeTab === 'vert' ? 'bg-indigo-500 text-white shadow-md' : 'bg-indigo-950/50 text-indigo-300 hover:bg-indigo-800'}`}
             >
-              VERT Ricketts
+              VERT-Ricketts
             </button>
             <button 
               type="button"
