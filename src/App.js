@@ -85,7 +85,7 @@ const calculateDentario = (maxInputs, mandInputs) => {
 
 const calculateVert = (vData) => {
   const edadNum = getNum(vData.edad);
-  const edadCalculo = edadNum > 0 ? edadNum : 9;
+  const edadCalculo = Math.min(Math.max(edadNum || 9, 9), 19);
   const difEdad = edadCalculo - 9;
 
   const baseNorms = {
