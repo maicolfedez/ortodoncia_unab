@@ -122,12 +122,14 @@ const calculateVert = (vData) => {
 
   const vertVal = sumDeviations / 5;
   const vertTotal = vertVal.toFixed(2);
+  const vertNum = Number(vertTotal);
 
   let biotipo = 'Mesofacial';
-  if (vertVal < -1.5) biotipo = 'Dolicofacial Severo';
-  else if (vertVal < -0.5) biotipo = 'Dolicofacial';
-  else if (vertVal <= 0.5) biotipo = 'Mesofacial';
-  else if (vertVal <= 1.5) biotipo = 'Braquifacial';
+  if (vertNum < -2) biotipo = 'Dolicofacial Severo';
+  else if (vertNum < -1) biotipo = 'Dolicofacial';
+  else if (vertNum <= -0.5) biotipo = 'Dolicofacial Suave';
+  else if (vertNum >= -0.49 && vertNum <= 0.49) biotipo = 'Mesofacial';
+  else if (vertNum <= 0.5) biotipo = 'Braquifacial';
   else biotipo = 'Braquifacial Severo';
 
   return {
