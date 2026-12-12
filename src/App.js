@@ -130,6 +130,7 @@ const calculateVert = (vData) => {
   else if (vertNum <= -0.5) biotipo = 'Dolicofacial Suave';
   else if (vertNum >= -0.49 && vertNum <= 0.49) biotipo = 'Mesofacial';
   else if (vertNum <= 0.5) biotipo = 'Braquifacial';
+  else if (vertNum <= 1) biotipo = 'Braquifacial Severo';
   else biotipo = 'Braquifacial Severo';
 
   return {
